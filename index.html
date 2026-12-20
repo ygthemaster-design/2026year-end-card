@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Horizons — A Shared Journey</title>
+<style>
+:root{color-scheme:light;--ink:#24352f;--muted:#56635a;--paper:#f5f2e9;--gold:#80572d}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;background-image:radial-gradient(ellipse at 50% 0%,#fffdf7,transparent 70%)}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #d6aa64;outline-offset:5px}.page{width:min(920px,calc(100% - 40px));margin:40px auto 28px}.eyebrow{display:flex;justify-content:space-between;font-size:10px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;gap:12px}.edition{color:var(--gold)}header{text-align:center;margin:26px 0 23px}h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(35px,5.5vw,58px);font-weight:400;letter-spacing:-2px;margin:0 0 11px}header p{font-size:18px;color:var(--muted);margin:0;line-height:1.6}.postcard{padding:12px;background:#fffdf8;box-shadow:0 12px 50px #26362c16,0 1px 5px #26362c12;border:1px solid #deded1;border-radius:4px}.scene{position:relative;aspect-ratio:4/3;overflow:hidden;background:#1a2928;--split:50%;isolation:isolate}.scene video{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;pointer-events:none}.scene #germany{clip-path:inset(0 calc(100% - var(--split)) 0 0);z-index:1}.shade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,#07181355,transparent 27%,transparent 65%,#071813b3)}.locations{position:absolute;left:25px;right:25px;top:24px;display:flex;justify-content:space-between;color:#fff;z-index:3;pointer-events:none}.place span{font-size:9px;letter-spacing:2.6px;display:block;margin-bottom:6px;opacity:.85}.place strong{font-family:Georgia,serif;font-size:28px;font-weight:400}.place:last-child{text-align:right}.divider{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:#fff9;z-index:4;pointer-events:none;transform:translateX(-1px)}.handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#fffc;backdrop-filter:blur(8px);border:1px solid #fff;box-shadow:0 3px 20px #0003;display:flex;align-items:center;justify-content:center;gap:11px;color:#294136;font-size:15px}.compare{position:absolute;inset:0;width:100%;height:100%;opacity:0;z-index:5;cursor:ew-resize;margin:0;touch-action:pan-y}.scene:has(.compare:focus-visible) .handle{outline:3px solid #d6aa64;outline-offset:4px}.caption{position:absolute;bottom:26px;left:26px;right:26px;color:white;z-index:3;pointer-events:none}.caption small{font-size:9px;letter-spacing:2.2px;text-transform:uppercase}.caption p{font-family:Georgia,serif;font-size:clamp(18px,3vw,27px);line-height:1.3;margin:10px 0 0;max-width:470px}.loading{position:absolute;inset:0;display:grid;place-items:center;z-index:6;background:#23382ddd;color:white;font-size:13px;padding:24px;text-align:center}.loading[hidden]{display:none}.transport{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 9px 5px}.controls{display:flex;gap:7px}.control{border:1px solid #dedfd5;background:transparent;color:var(--ink);padding:9px 12px;border-radius:30px;font-size:11px;min-height:36px}.control:hover{background:#eeeee3}.control[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.hint{color:var(--muted);font-size:11px;text-align:right}.scenes{display:flex;gap:5px;padding:5px;background:#e8e9df;border-radius:40px;margin:22px auto 0;max-width:650px}.scenes button{flex:1;white-space:nowrap;padding:12px 8px;border:0;border-radius:30px;background:transparent;color:#92988f;font-size:12px}.scenes button.active{background:var(--ink);color:#fff;box-shadow:0 2px 6px #24352f20}.scenes button:not(:disabled):not(.active){color:var(--ink)}.scenes button:not(:disabled):hover{background:#d9dfd2}.scenes button.active:hover{background:var(--ink)}.scenes button:disabled{cursor:default}.progress{position:absolute;bottom:0;left:0;height:2px;background:#e4c28a;z-index:4;width:0;pointer-events:none}@media(max-width:600px){.page{width:calc(100% - 24px);margin-top:24px}.eyebrow{font-size:8px;letter-spacing:1.3px}header{margin:23px 0 20px}h1{letter-spacing:-1.3px}.postcard{padding:7px}.locations{left:16px;right:16px;top:17px}.place strong{font-size:23px}.place span{font-size:8px}.caption{left:16px;bottom:18px;right:16px}.caption p{font-size:19px;max-width:270px}.caption small{font-size:8px}.transport{padding:12px 3px 5px;flex-wrap:wrap}.hint{font-size:10px}.scenes{margin-top:17px}.scenes button{font-size:10px;padding:10px 3px}.handle{width:42px;height:42px}}
+
+.shade{z-index:3}.locations,.caption{z-index:8}.loading{z-index:10}
+.place{background:rgb(12 23 30 / 78%);border:1px solid #ffffff50;border-radius:9px;padding:10px 14px;box-shadow:0 2px 12px #0002}
+.place span{opacity:1;font-size:10px;letter-spacing:1.8px}.place strong{font-size:26px}
+.caption{right:auto;width:max-content;max-width:calc(100% - 52px);padding:13px 17px;border-radius:9px;background:rgb(12 23 30 / 82%);border:1px solid #ffffff38;text-shadow:none}
+.caption small{font-size:11px;letter-spacing:1.5px}.caption p{font-size:clamp(18px,2.7vw,25px);margin-top:7px}
+.control{font-size:12px;min-height:44px;padding:10px 14px}.control:disabled{opacity:.55;cursor:wait}.hint{font-size:12px}
+.scene-picker-label{text-align:center;margin:25px 0 10px;font-size:13px;font-weight:600;letter-spacing:.3px}.scene-picker-label span{font-weight:400;color:var(--muted);margin-left:7px}
+.scenes{position:relative;margin:0 auto;padding:8px;gap:7px;max-width:700px;border:1px solid #fff;background:#e4e9e1;box-shadow:0 10px 24px #24352f26,0 3px 6px #24352f16,inset 0 1px 0 #ffffff;border-radius:22px}
+.scenes button{min-height:58px;font-size:14px;font-weight:600;border-radius:15px;transition:transform .18s,box-shadow .18s,background .18s}
+
+.scenes button.active{transform:translateY(-2px);box-shadow:0 6px 12px #20372a38,inset 0 1px 0 #ffffff24;background:#24352f}
+.scenes button:not(:disabled):not(.active):hover{background:#f8faf5;box-shadow:0 3px 8px #24352f18;transform:translateY(-2px)}
+
+button:focus-visible{outline:3px solid #855b23;outline-offset:3px}.scene:has(.compare:focus-visible) .handle{outline:3px solid #fff;box-shadow:0 0 0 7px #24352f}
+@media(max-width:600px){.locations{left:12px;right:12px;top:12px}.place{padding:7px 10px}.place strong{font-size:20px}.place span{font-size:9px;margin-bottom:3px}.caption{left:12px;bottom:12px;max-width:calc(100% - 24px);padding:9px 11px}.caption small{font-size:10px}.caption p{font-size:17px;line-height:1.3;margin-top:5px}.controls{gap:5px}.control{padding:9px 11px}.hint{font-size:11px}.scenes{gap:4px;padding:6px;border-radius:19px}.scenes button{font-size:12px;padding:10px 3px;min-height:56px;border-radius:13px}.scene-picker-label{margin-top:21px}}
+@media(prefers-reduced-motion:reduce){.scenes button{transition:none}}
+.scenes,.scenes button{border-radius:999px}.scenes button{min-height:48px}.scenes{margin-bottom:30px}
+header p{max-width:760px;margin:0 auto}
+/* One shared pill moves continuously between all four scene buttons. */
+.scenes{isolation:isolate}
+.scene-highlight{position:absolute;left:0;top:0;z-index:0;pointer-events:none;border-radius:999px;background:var(--ink);box-shadow:0 6px 12px #20372a38,inset 0 1px 0 #ffffff24}
+.scenes.indicator-ready .scene-highlight{transition:transform 480ms ease-in-out,width 480ms ease-in-out,height 480ms ease-in-out}
+.scenes button,.scenes button.active,.scenes button:not(:disabled):hover,.scenes button.active:hover,.scenes button:not(:disabled):not(.active):hover{position:relative;z-index:1;background:transparent;box-shadow:none;transform:none;transition:color 240ms ease-in-out}
+.scenes button.active{color:#fff}
+@media(prefers-reduced-motion:reduce){.scenes.indicator-ready .scene-highlight,.scenes button{transition:none}}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="eyebrow"><span>A year of connections</span><span class="edition">Germany ↔ China</span></div>
+<header><h1>Two Horizons. A Shared Journey.</h1><p>To everyone who shared ideas, offered support, and encouraged me this year: thank you！</p></header>
+<section class="postcard" aria-label="Interactive travel postcard">
+<div class="scene" id="scene">
+<video id="china" src="assets/china.mp4" muted playsinline preload="auto" aria-label="Urban driving in China"></video>
+<video id="germany" src="assets/germany.mp4" muted playsinline preload="auto" aria-label="Urban driving in Germany"></video>
+<div class="shade" aria-hidden="true"></div>
+<div class="locations"><div class="place"><span>EUROPE</span><strong>Germany</strong></div><div class="place"><span>ASIA</span><strong>China</strong></div></div>
+<div class="divider"><div class="handle"><span>‹</span><span>›</span></div></div>
+<input id="compare" class="compare" type="range" min="0" max="100" value="50" step="0.1" aria-label="Compare Germany and China" aria-describedby="compare-help" aria-valuetext="50% Germany, 50% China">
+<div class="caption" aria-live="polite" aria-atomic="true"><small>01 / Urban drive</small><p>For the conversations<br>that opened new perspectives.</p></div>
+<div class="progress" id="progress"></div><div class="loading" id="loading" role="status">Preparing your journey…</div>
+</div>
+<div class="transport"><div class="controls"><button class="control" id="play" type="button">Play</button><button class="control" id="demo" type="button" aria-pressed="false">Auto compare</button><button class="control" id="reset" type="button" aria-label="Reset comparison to the middle">Reset split</button></div><span class="hint" id="compare-help">Drag the divider to compare · 拖动对比</span></div>
+</section>
+<p class="scene-picker-label" id="scene-picker-label">Choose a scene <span>选择场景</span></p>
+<nav class="scenes" aria-labelledby="scene-picker-label"><span class="scene-highlight" aria-hidden="true"></span><button class="active" data-scene="urban" aria-current="true">Urban drive</button><button data-scene="highway">Highway</button><button data-scene="parking">Parking</button><button data-scene="camping">Camping</button></nav>
+</main>
+<script>
+const a=document.querySelector('#germany'),b=document.querySelector('#china'),scene=document.querySelector('#scene'),range=document.querySelector('#compare'),play=document.querySelector('#play'),demo=document.querySelector('#demo'),loading=document.querySelector('#loading');
+const scenes={
+ urban:{label:'01 / Urban drive',title:'Urban driving',files:['germany.mp4','china.mp4'],caption:'For every conversation\nthat broadened my perspective.',sync:true},
+ highway:{label:'02 / Highway',title:'Highway driving',files:['germany-highway.mp4','china-highway.mp4'],caption:'For the encouragement\nthat kept me moving forward.',sync:false},
+ parking:{label:'03 / Parking',title:'Parking',files:['germany-parking.mp4','china-parking.mp4'],caption:'For making space\nfor new ideas and connections.',sync:false},
+ camping:{label:'04 / Camping',title:'Camping',files:['germany-camping.mp4','china-camping.mp4'],caption:'For reminding me to slow down\nand enjoy the journey.',sync:false}
+};
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+let playing=false,playbackWanted=false,automatic=false,ready=false,demoStart=0,currentScene='urban',generation=0,playAttempt=0,loadController;
+const sceneOrder=Object.keys(scenes),sceneInterval=30000;
+let sceneElapsed=0,lastFrame=null;
+a.loop=b.loop=true;
+const sceneNav=document.querySelector('.scenes'),highlight=sceneNav.querySelector('.scene-highlight');
+function moveHighlight(){
+ const active=sceneNav.querySelector('.active');if(!active)return;
+ highlight.style.width=active.offsetWidth+'px';highlight.style.height=active.offsetHeight+'px';
+ highlight.style.transform=`translate(${active.offsetLeft}px, ${active.offsetTop}px)`;
+ if(!sceneNav.classList.contains('indicator-ready')){void highlight.offsetWidth;sceneNav.classList.add('indicator-ready')}
+}
+new ResizeObserver(moveHighlight).observe(sceneNav);
+function setSplit(v){range.value=v;scene.style.setProperty('--split',v+'%');range.setAttribute('aria-valuetext',`${Math.round(v)}% Germany, ${Math.round(100-v)}% China`)}
+function stopDemo(){automatic=false;demo.setAttribute('aria-pressed','false')}
+function pause(){playAttempt++;playbackWanted=false;playing=false;a.pause();b.pause();play.textContent='Play'}
+async function start(){if(!ready)return;playbackWanted=true;const attempt=++playAttempt;try{await Promise.all([a.play(),b.play()]);if(attempt!==playAttempt)return;playing=true;lastFrame=performance.now();play.textContent='Pause'}catch(e){if(attempt!==playAttempt)return;pause();play.textContent='Play'}}
+function loaded(v,signal){return new Promise((resolve,reject)=>{
+ const clean=()=>{v.removeEventListener('loadeddata',ok);v.removeEventListener('error',fail);signal.removeEventListener('abort',cancel)};
+ const ok=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('Video could not load'))},cancel=()=>{clean();reject(new DOMException('Aborted','AbortError'))};
+ if(signal.aborted){cancel();return}if(v.readyState>=2){ok();return}
+ v.addEventListener('loadeddata',ok);v.addEventListener('error',fail);signal.addEventListener('abort',cancel,{once:true});
+})}
+async function selectScene(key,initial=false){
+ sceneElapsed=0;
+ if(!initial&&key===currentScene)return;
+ const resume=initial?!reducedMotion.matches:(playbackWanted||automatic);
+ const id=++generation;loadController?.abort();loadController=new AbortController();
+ pause();playbackWanted=resume;ready=false;currentScene=key;loading.hidden=false;loading.textContent='Preparing your journey…';
+ play.disabled=demo.disabled=true;
+ const data=scenes[key];
+ document.querySelector('.caption small').textContent=data.label;
+ const caption=document.querySelector('.caption p');caption.textContent=data.caption;caption.style.whiteSpace='pre-line';
+ document.querySelector('#progress').style.width='0%';
+ document.querySelectorAll('[data-scene]').forEach(button=>{const active=button.dataset.scene===key;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));if(active)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current');});
+ moveHighlight();
+ [a,b].forEach((v,i)=>{v.setAttribute('aria-label',`${data.title} in ${i===0?'Germany':'China'}`);v.src='assets/'+data.files[i];v.load()});
+ try{await Promise.all([loaded(a,loadController.signal),loaded(b,loadController.signal)]);if(id!==generation)return;ready=true;loading.hidden=true;play.disabled=demo.disabled=false;if(playbackWanted&&!document.hidden)await start()}
+ catch(e){if(id!==generation||e.name==='AbortError')return;loading.textContent='Video could not load. Keep the assets folder next to index.html, then reload in Safari or Chrome.'}
+}
+range.addEventListener('input',()=>{stopDemo();setSplit(+range.value)});range.addEventListener('pointerdown',stopDemo);
+play.addEventListener('click',()=>{if(playing){pause();stopDemo()}else start()});
+demo.addEventListener('click',()=>{automatic=!automatic;demo.setAttribute('aria-pressed',String(automatic));demoStart=performance.now();if(automatic)start()});
+document.querySelector('#reset').addEventListener('click',()=>{stopDemo();setSplit(50)});
+document.querySelectorAll('[data-scene]').forEach(button=>button.addEventListener('click',()=>selectScene(button.dataset.scene)));
+function tick(now){const delta=lastFrame===null?0:Math.max(0,now-lastFrame);lastFrame=now;if(playing&&ready&&!document.hidden){sceneElapsed+=delta;if(sceneElapsed>=sceneInterval){selectScene(sceneOrder[(sceneOrder.indexOf(currentScene)+1)%sceneOrder.length])}}if(automatic){const t=(now-demoStart)/1000;setSplit(50+44*Math.sin(t*Math.PI/6))}if(playing&&ready){if(scenes[currentScene].sync&&Math.abs(a.currentTime-b.currentTime)>.12&&b.readyState>=2&&!b.seeking)b.currentTime=a.currentTime;document.querySelector('#progress').style.width=(a.currentTime/a.duration*100)+'%'}requestAnimationFrame(tick)}requestAnimationFrame(tick);
+reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches){pause();stopDemo()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){pause();stopDemo()}});
+selectScene('urban',true);
+</script>
+</body>
+</html>
